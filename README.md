@@ -1,17 +1,17 @@
 # Atividades da Faculdade
 
-Repositório com as atividades da disciplina.
+Repositório com as atividades da disciplina, organizadas por semana.
 
 | Pasta | Atividade |
 |---|---|
-| [atividade-1](atividade-1) | Ambiente React + Node.js com Vite e componente `Cabecalho` |
-| atividade-2 | *(em breve)* |
-| atividade-3 | *(em breve)* |
+| [semana-16](semana-16) | Ambiente React + Node.js com Vite e componente `Cabecalho` |
+| semana-17 | *(em breve)* |
+| semana-18 | *(em breve)* |
 
 ## Como rodar uma atividade
 
 ```
-cd atividade-1
+cd semana-16
 npm install
 npm run dev
 ```
